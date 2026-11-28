@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "gameId": "wordle",
+  "date": "2026-11-28",
+  "puzzleId": "nyt-wordle-1988",
+  "source": "external",
+  "puzzle": {
+    "answer": "WOOZY",
+    "maxGuesses": 6
+  }
+}
