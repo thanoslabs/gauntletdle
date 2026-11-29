@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "gameId": "wordle",
+  "date": "2026-11-29",
+  "puzzleId": "nyt-wordle-1989",
+  "source": "external",
+  "puzzle": {
+    "answer": "PEONY",
+    "maxGuesses": 6
+  }
+}
